@@ -1,0 +1,89 @@
+/* Seite «Geld»: gleiches Aussehen wie die Handy-Ansicht von Manu Finance */
+.gd{--g:#42c99a;--r:#e46b78;--a:#d9ad5b;--m:#a1a1aa;min-height:100vh;color:#f4f4f5;font:14px/1.3 Inter,-apple-system,system-ui,sans-serif;padding:calc(env(safe-area-inset-top) + 10px) 14px 30px;margin-bottom:calc(-100px - env(safe-area-inset-bottom));padding-bottom:calc(120px + env(safe-area-inset-bottom));
+  background:radial-gradient(90% 420px at 15% -40px,#2f55d42e,transparent 70%),radial-gradient(70% 360px at 100% 560px,#2346be17,transparent 70%),#07080c}
+.gd p,.gd h1,.gd h3{margin:0}
+.gd i{font-style:normal}
+.gd b,.gd h1,.gd h3{font-family:inherit}
+.gd .pos{color:var(--g)}.gd .neg{color:var(--r)}.gd .amb{color:var(--a)}.gd .vio{color:#b4c6fb}
+.gd-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}
+.gd-me{position:relative;width:42px;height:42px;margin:5px;border-radius:50%;display:grid;place-items:center;background:#111113;border:1px solid #252528;font-weight:700}
+.gd-me svg{position:absolute;inset:-6px;width:52px;height:52px;transform:rotate(-90deg);fill:none;stroke-width:2.6}
+.gd-hi{font-size:18px;color:#c4c1e0;font-weight:500}
+.gd h1{font-size:34px;font-weight:800;letter-spacing:-1.5px;line-height:1.1}
+.gd-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:14px 0}
+.gd-bw,.gd-kpi.red{grid-column:1/-1}
+.gd-card{display:block;width:100%;text-align:left;background:#111113;border:1px solid #242427;border-radius:18px;padding:16px;margin-bottom:16px}
+.gd-kpi{padding:14px;margin:0}
+.gd-ico{width:32px;height:32px;border-radius:9px;display:grid;place-items:center;margin-bottom:10px;background:#2f55d433;color:#7f9cf2}
+.profit .gd-ico{background:#42c99a1f;color:var(--g)}.red .gd-ico{background:#ff4d6dd9;color:#fff}
+.gd-l{font-size:12.5px;font-weight:500;color:#d4d1ee}
+.gd-v{display:block;font-size:18px;font-weight:700;letter-spacing:-.6px;margin:6px 0 8px;white-space:nowrap}
+.gd-v,.gd-ra,.gd-now,.gd-pct,.gd-hist b,.gd-tip b{font-variant-numeric:tabular-nums}
+.gd-d{display:flex;align-items:center;gap:4px;font-size:12px;font-weight:700;color:var(--m)}
+
+/* Bankkarte */
+.gd-bank{position:relative;display:block;width:100%;min-height:190px;padding:14px;text-align:left;overflow:hidden;border-radius:18px;border:1px solid #8caaff59;background:radial-gradient(120% 140% at 0 0,#2d55d6 0,#1a3796 38%,#0c1a4d 72%,#070d26 100%);box-shadow:0 18px 40px -18px #1432a099,inset 0 1px 0 #ffffff1f}
+.gd-bank.sv{background:radial-gradient(120% 140% at 0 0,#1f8f74 0,#14604f 40%,#0a3329 75%,#051a15 100%);border-color:#8cffd74d}
+.gd-bank.minus{background:radial-gradient(120% 140% at 0 0,#b8324a 0,#7a1c2f 40%,#3a0c18 75%,#1a060c 100%);border-color:#ff8ca066}
+.gd-chip{display:block;position:relative;width:38px;height:28px;border-radius:7px;margin-bottom:10px;background:linear-gradient(135deg,#f3e4b0,#c9a95a 45%,#f1dfa3 70%,#b8954a);box-shadow:inset 0 0 0 1px #0003}
+.gd-chip::before{content:"";position:absolute;inset:7px 0;border:solid #5a461473;border-width:1px 0}.gd-chip::after{content:"";position:absolute;inset:0 13px;border:solid #5a461473;border-width:0 1px}
+.gd-bank .gd-l{display:flex;align-items:center;gap:6px;color:#e1e9ffcc}
+.gd-bank .gd-v{font-size:30px;color:#fff;margin:6px 0 8px}
+.gd-saved{display:inline-flex;align-items:center;gap:6px;margin-bottom:10px;padding:4px 10px 4px 8px;border-radius:99px;border:1px solid #fff3;background:#ffffff1f;color:#e6edff;font-size:12.5px;font-weight:600}
+.gd-bank .gd-d.pos{color:#5ff2b8}.gd-bank .gd-d.neg{color:#ff9aa8}.gd-bank .gd-d{color:#d2deffb3}
+.gd-spark{position:absolute;top:16px;right:14px;overflow:visible;opacity:.9}
+.gd-brand{position:absolute;right:18px;bottom:16px}
+.gd-dots{position:absolute;left:50%;bottom:12px;transform:translateX(-50%);display:flex;gap:5px}
+.gd-dots i{width:5px;height:5px;border-radius:3px;background:#ffffff4d}
+.gd-bank:not(.sv) .gd-dots i:first-child,.gd-bank.sv .gd-dots i:last-child{width:14px;background:#fff}
+.gd-sweep{position:absolute;inset:0;pointer-events:none;background:linear-gradient(115deg,transparent 35%,#ffffff38 50%,transparent 65%) 130% 0/250% 100%;animation:gdsweep 1.4s .6s ease-out both}
+@keyframes gdsweep{to{background-position:-30% 0}}
+
+/* Monatsziel */
+.gd-cap{font-size:12.5px;font-weight:600;letter-spacing:1.6px;text-transform:uppercase;color:var(--m)}.gd-cap em{font-style:normal;color:#71717a}
+.gd-gt{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin:8px 0 12px}
+.gd-now{font-size:32px;font-weight:800;letter-spacing:-1.5px;line-height:1;color:#87a6f8}.ok .gd-now{color:#2ee6a0}
+.gd-of{font-size:15px;font-weight:600;color:var(--m);white-space:nowrap}
+.gd-pct{font-size:34px;font-weight:800;letter-spacing:-2px;line-height:.9}
+.gd-bar{display:block;height:16px;border-radius:99px;background:#00000059;border:1px solid #ffffff11;overflow:hidden}
+.gd-bar i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,#3d6bff,#2f55d4)}.ok .gd-bar i{background:linear-gradient(90deg,#1fcf86,#7ef0c5)}
+.gd-foot{display:block;font-size:12.5px;color:var(--m);margin-top:10px}.gd-foot b{color:#fff}
+.gd-goal.ok{border-color:#2ee6a059}
+.gd-hist{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:5px;margin-top:12px}
+.gd-hist span{padding:6px 2px;border-radius:10px;border:1px solid #242427;background:#0d0d0f;text-align:center;font-size:10.5px;color:var(--m)}
+.gd-hist b{display:block;font-size:11px;color:#e4e4e7;margin-top:3px}.gd-hist .ok{border-color:#42c99a61;background:#42c99a12}.gd-hist .ok b{color:var(--g)}.gd-hist .cur{border-color:#2f55d48c}.gd-hist .na{opacity:.4}
+.gd-run{display:block;font-size:13px;color:#e6c17e;margin-top:10px;font-weight:600}
+
+/* Verlauf */
+.gd-h{display:flex;align-items:center;flex-wrap:wrap;gap:10px 14px;margin-bottom:12px;color:#7f9cf2}
+.gd h3{font-size:15px;font-weight:600;letter-spacing:-.2px;color:#f4f4f5}
+.gd-seg,.gd-sw{margin-left:auto}
+.gd-seg{display:flex;gap:2px;padding:4px;border-radius:9px;background:#151517;border:1px solid #29292d}
+.gd-seg button{padding:0 10px;min-height:32px;border-radius:7px;font-size:13px;font-weight:600;color:#bdb9dc}
+.gd-seg [aria-pressed=true]{background:#2f55d4;color:#fff}
+.gd-chart{position:relative;height:210px;touch-action:pan-y}
+.gd-chart svg{overflow:visible}.gd-chart text{fill:#8d8aac;font-size:12px}
+.gd-chart .gl{stroke:#ffffff0f}.gd-chart .zero{stroke:#ffffff2e;stroke-dasharray:4 4}.gd-chart .hl{stroke:#ffffff59}.gd-chart .hd{fill:#fff;stroke:#2f55d499;stroke-width:5}
+.gd-line{filter:drop-shadow(0 0 5px #2f55d4)}
+.gd-tip{pointer-events:none;white-space:nowrap;padding:8px 14px;border-radius:12px;background:#17171a;border:1px solid #2e2e33;box-shadow:0 8px 24px #0006;font-size:14px}
+.gd-tip{position:absolute;transform:translate(-50%,calc(-100% - 16px));text-align:center}
+.gd-tip b,.gd-tip small{display:block}.gd-tip small{font-size:11.5px;color:var(--m);margin-top:2px}
+
+/* Listen */
+.gd-row{display:flex;align-items:center;gap:12px;padding:13px 4px}.gd-row+.gd-row{border-top:1px solid #ffffff0a}
+.gd-ri{width:38px;height:38px;border-radius:11px;flex:none;display:grid;place-items:center;background:#2f55d42e;color:#7f9cf2}
+.gd-ri.green{background:#2ee6a01f;color:var(--g)}.gd-ri.red{background:#ff4d6d24;color:var(--r)}.gd-ri.amber{background:#ffc24d21;color:var(--a)}
+.gd-ri.av{width:40px;height:40px;border-radius:50%;background:#111113;border:1px solid #252528;color:#fff;font-size:13px;font-weight:700}
+.gd-rm{flex:1}.gd-rm b,.gd-rm small{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.gd-rm b{font-size:14.5px;font-weight:600}.gd-rm small{font-size:12px;color:var(--m);margin-top:3px}
+.gd-ra{font-size:14.5px;font-weight:700;white-space:nowrap}
+.gd-empty{color:var(--m);padding:18px 4px;text-align:center}
+
+/* Bewegung */
+.gd-bw{transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .6s cubic-bezier(.2,1.2,.3,1);touch-action:pan-y}
+.gd-bw.held{transition-duration:.09s}
+.gd-shine{position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(60% 80% at var(--sx,50%) var(--sy,0%),#ffffff38,transparent 60%)}
+.held .gd-shine{opacity:1}
+.enter .gd-bar i{animation:wide 1s .25s cubic-bezier(.2,.85,.25,1) backwards}
+.gd-card{background:linear-gradient(180deg,#151518,#0f0f11);box-shadow:inset 0 1px 0 #ffffff0a,0 14px 30px -18px #000}
+.gd-goal:active{scale:.985}.gd-goal{transition:scale .2s}
