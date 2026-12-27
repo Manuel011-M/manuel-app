@@ -1,1 +1,0 @@
-{"name":"manuel-app","private":true,"type":"module","scripts":{"test":"sh test/test.sh"}}

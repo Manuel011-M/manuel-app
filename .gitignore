@@ -1,6 +1,0 @@
-dist/
-node_modules/
-.wrangler/
-.DS_Store
-# Tests bleiben auf dem Mac
-test/
