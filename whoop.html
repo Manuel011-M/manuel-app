@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="de-CH">
+<head>
+<meta charset="utf-8">
+<title>WHOOP verbinden · Manuel</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#071a3a">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<style>
+#app{padding-bottom:48px}
+main{padding:16px 20px 0;max-width:560px}
+main p{margin:0 0 14px;line-height:1.5}
+main a{color:var(--go)}
+code{display:block;padding:14px;border-radius:14px;background:#0c1626;border:1px solid #6aa8ff66;word-break:break-all;font-size:15px;margin:0 0 14px;user-select:all}
+</style>
+</head>
+<body>
+<div id="app">
+<header class="top"><h1>WHOOP verbinden</h1><p id="lead">Schritt 1 von 2</p></header>
+<main>
+<form id="start"><label>Client ID<input id="id" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="von deiner WHOOP-App"></label><p>Nur die Client ID. Das Client Secret gehört nie hierher.</p><button class="go">Weiter zu WHOOP</button></form>
+<div id="done" hidden><p>WHOOP hat Ja gesagt. Kopier diesen Code, er gilt nur kurz und nur einmal:</p><code id="code"></code><button class="go" id="copy">Code kopieren</button><p style="margin-top:18px">Dann <a href="https://github.com/Manuel011-M/manuverse/actions/workflows/whoop.yml" target="_blank" rel="noopener">hier auf GitHub</a> rechts auf «Run workflow», den Code einfügen und auf den grünen Knopf drücken.</p></div>
+<p id="err" class="err" hidden></p>
+</main>
+</div>
+<script src="whoop.js"></script>
+</body>
+</html>
